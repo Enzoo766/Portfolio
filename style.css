@@ -1,0 +1,304 @@
+body html{
+    margin:0;
+    padding:0;
+}
+@font-face {
+    font-family: "MaPoliceTitre";
+    src: url("./typo/Lostar.ttf");
+}
+@font-face {
+    font-family: "PoliceBoutton";
+    src: url("./typo/Arista-Pro-Light-trial.ttf");
+}
+@font-face {
+    font-family: "PolicePara";
+    src: url("./typo/The\ Glorious-Regular.otf");
+}
+body{
+    background-color: bisque;
+   
+}
+body nav {
+    
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    background: bisque;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+nav{
+font-family: "MaPoliceTitre";
+position: relative;
+width: 524px;
+height: 50px;
+background-color: brown;
+border-radius: 8px;
+display: flex;
+justify-content: center;
+
+}
+nav a {
+width: 150px;
+position: relative;
+font-size: 1em;
+font-weight: 500;
+color: brown;
+text-decoration: none;
+padding: 0 23px;
+z-index: 1;
+
+}
+nav a:hover{
+ color: brown;
+}
+nav span{
+
+position: absolute;
+top: 0;
+left: 0;
+width: 85px;
+height: 100%;
+border:solid brown;
+border-radius: 8px;
+transition: .5s;
+
+}
+nav a:nth-child(1):hover~span{
+    left: 0%;
+    width: 85px;
+}
+nav a:nth-child(2):hover~span{
+    left: 20%;
+    width: 80px;
+}
+nav a:nth-child(3):hover~span{
+left: 42%;
+width: 110px;
+}
+nav a:nth-child(4):hover~span{
+left: 60%;
+width: 100px;
+}
+nav a:nth-child(5):hover~span{
+left: 82%;
+width: 110px;
+}
+h1{
+    font-family: "MaPoliceTitre";
+    text-align: center;
+    color: rgb(128, 0, 0);
+    font-size: 100px;
+}
+h2{
+    font-family: "MaPoliceTitre";
+    text-align: center;
+    color: rgb(128, 0, 0);
+    font-size: 80px;
+}
+
+
+header h1{
+    font-family: "MaPoliceTitre";
+    text-align: center;
+    color: rgb(128, 0, 0);
+    font-size: 100px;
+}
+header p{
+    text-align: center;
+   
+}
+header div button{
+    color: aliceblue;
+    border-color: black;
+    background-color: brown;
+    width: 200px;
+    margin: 5px;
+    padding: 5px;
+    font-size: x-large;
+    font-family: "PoliceBoutton";
+}
+header div{
+    width: 100%;
+    display: flex ;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#contact {
+    position: relative;
+    float: right;
+   
+
+}
+#blocHorizontal{
+    padding-top: 25%;
+    width: 250vw;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    transform: rotate(90deg)translateY(-100vh);
+    transform-origin: top left;
+}
+#container{
+    background-color: bisque;
+    padding-right: 50px;
+    margin-left: -1000px;
+    margin-right: 50px;
+    width: 80vh;
+    height: 97vw;
+    transform: rotate(-90deg)translateX(-100vh);
+    transform-origin: top left;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+body, .slider {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+a:hover{
+    color: aliceblue;
+}
+img{
+    padding: 10px;
+}
+#presentation{
+    font-family:"PolicePara" ;
+    color: brown;
+
+}
+#paraphoto{
+    color: brown;
+    font-family: "PolicePara";
+}
+#titrephoto{
+    color: brown;
+    font-family: "MaPoliceTitre";
+}
+#photodemoi{
+    text-align: center;
+}
+.video-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+#para{
+    font-family:"PolicePara" ;
+    color: brown;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+#logoaac{
+    margin-left: 525px;   
+}
+#imagepiano{
+    width: 20%;
+    margin-left: 620px;
+}
+/* Responsive global styles */
+@media (max-width: 1200px) {
+    nav {
+        width: 100%;
+        min-width: unset;
+    }
+    nav a {
+        font-size: 0.95em;
+        padding: 0 12px;
+    }
+    h1 {
+        font-size: 60px;
+    }
+    h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        height: auto;
+        width: 100%;
+    }
+    nav a {
+        width: auto;
+        padding: 0 10px;
+        font-size: 0.9em;
+    }
+    section, .video-container {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+    #logoaac, #imagepiano {
+        margin-left: 0 !important;
+        width: 60% !important;
+        display: block;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    h1 {
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        height: auto;
+    }
+    nav a {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+        text-align: center;
+        font-size: 1em;
+    }
+    section, .video-container {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+    img, #logoaac, #imagepiano {
+        width: 90% !important;
+        height: auto !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        display: block;
+        padding: 5px;
+    }
+    h1 {
+        font-size: 28px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    h1, h2 {
+        font-size: 18px;
+    }
+    nav a {
+        font-size: 0.9em;
+    }
+}

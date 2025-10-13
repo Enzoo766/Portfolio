@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style1.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="accueil"></div>
+<header>
+
+
+        <!-- <a href="index.html">Home</a>
+        </div>
+        <a href="#communicationproject">Communication Project</a></div>
+        <a href="#audiovisualproject">Audio-visual Project</a></div> -->
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#graphicproject">Projet de Graphisme</a>
+            <a href="#communicationproject">Projet de Communication</a>
+            <a href="#audiovisualproject">Projet Audio-Visuel</a>
+            <span></span>
+        </nav>
+
+    
+</header>
+<h1>Ecole</h1>
+
+<section id="page">
+<br>
+<div id="graphicproject">
+    <br><br><br>
+<h2>Projet de Graphisme</h2>
+    
+        <p id="textegraphic">Vous retrouverez ci-dessous quelques projets en cours de création graphique. On nous apprend à utiliser les applications de la suite Adobe. </p><br>
+        <p id="textegraphic">Projet n°1 : Objectif — créer une page publicitaire pour un parfum, avec comme point de départ notre prénom.<br><br>
+Projet n°2 : Diviser un visage et y ajouter une référence à la culture Gen Z.<br><br>
+Projet n°3 : Création d’un dépliant pour un salon de coiffure en partant de zéro.<br><br>
+Projet n°4 : Trouver un projet professionnel avec quelqu’un et respecter son cahier des charges. J’ai donc travaillé avec ma mère afin de réaliser l’enseigne de son entreprise « La P’tite vie en Mam ».</p><br>
+        <br>
+<section class="container">
+            <div class="slider-wrapper">
+                <div class="slider">
+                    <img id="slide-1" src="image/logoprenom1.jpg" alt="First Project: (texte chat gpt a faire)-> Logo prenom">
+                    <img id="slide-2" src="image/mihomme mimorty 2.jpg" alt="Second Project: (texte chat gpt a faire)-> Homme/Morty">
+                    <img id="slide-3" src="image/cettefoiscestlabonne.jpg" alt="Third Project: (texte chat gpt a faire)-> flyer Atelier Coiffure">
+                    <img id="slide-4" src="image/Enseigne phase 3.jpg" alt="Four Project: (texte chat gpt a faire)-> flyer Atelier Coiffure">       
+                    <div class="slider-nav">
+                        <!-- ...existing code... -->
+                        <a href="#" onclick="goToSlide(0, event)"></a>
+                        <a href="#" onclick="goToSlide(1, event)"></a>
+                        <a href="#" onclick="goToSlide(2, event)"></a>
+                        <a href="#" onclick="goToSlide(3, event)"></a>
+<!-- ...existing code... -->
+                    </div>
+            </div>
+        </section>
+    </div>
+    <script>
+    function goToSlide(index, event) {
+        if (event) event.preventDefault(); // Empêche le scroll en haut de page
+        const slider = document.querySelector('.slider');
+        const slideWidth = slider.clientWidth;
+        slider.scrollLeft = index * slideWidth;
+    }
+</script>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <div id="communicationproject">
+        <br><br><br>
+            <h2>Projet de Communication</h2>
+    
+            <p id="textegraphic">Dans ma formation, nous travaillons également sur des projets de communication et de marketing au sens large du terme. Voici donc l’un de nos projets réalisés en équipe.</p>
+                <div id="sae201"><iframe src="image/SAE 201.pdf" width="100%" height="800px">
+                </iframe></div>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <div id="audiovisualproject">
+        <div class="video-container">
+            <br><br><br><br>
+            <h2>Projet Audio-Visuel</h2>
+                <p id="textegraphic">Ici vous retrouverez mon tout premier court metrage, c'est moi la voix off ;)</p><br>
+        
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/K-qG7Bqcr7o?si=Tf1MFM-l4LAoWLAd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+                <p id="textegraphic">N'hésitez pas liker, commenter la video ;)</p>
+        </div>
+    </div>
+    <br><br><br><br><br>
+</section>
+
+
+</div>
+</body>
+</html>
